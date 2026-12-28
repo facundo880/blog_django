@@ -5,10 +5,23 @@
 {% block content %}
 <h1>Un blog sobre Python, hecho con Python</h1>
 <p class="bajada">¡Hola! Te doy la bienvenida a mi blog. Acá comparto lo que voy aprendiendo de programación e inteligencia artificial.</p>
-<p><a class="boton" href="{% url 'posts:lista_posts' %}">Ver los posts</a></p>
+<p><a class="boton" href="{% url 'posts:lista_posts' %}">Ver todos los posts</a></p>
+
+<section>
+    <h2>Últimos posts</h2>
+    {% for post in posts %}
+    <article class="post">
+        <h3>{{ post.titulo }}</h3>
+        <p class="datos">{{ post.autor }} · {{ post.fecha_creacion|date:"j \d\e F \d\e Y" }}</p>
+        <p>{{ post.contenido|truncatewords:20 }}</p>
+    </article>
+    {% empty %}
+    <p>Todavía no hay posts publicados.</p>
+    {% endfor %}
+</section>
 
 <section>
     <h2>Sobre el proyecto</h2>
-    <p>Este blog empezó como un programa de consola y hoy es un sitio web hecho con Django. Cada página sigue el mismo recorrido: una ruta llama a una vista, la vista devuelve un template y el template carga sus estilos.</p>
+    <p>Este blog empezó como un programa de consola y hoy es un sitio web hecho con Django. Cada página sigue el mismo recorrido: una ruta llama a una vista, la vista busca los posts en la base de datos y el template los muestra.</p>
 </section>
 {% endblock %}

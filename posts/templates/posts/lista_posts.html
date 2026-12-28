@@ -7,8 +7,8 @@
 {% for post in posts %}
 <article class="post">
     <h2>{{ post.titulo }}</h2>
-    <p>{{ post.contenido }}</p>
-    <p class="tags">{{ post.tags|join:" · " }}</p>
+    <p class="datos">{{ post.autor }} · {{ post.fecha_creacion|date:"j \d\e F \d\e Y" }}</p>
+    {{ post.contenido|linebreaks }}
 </article>
 {% empty %}
 <p>Todavía no hay posts publicados.</p>

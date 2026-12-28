@@ -1,0 +1,57 @@
+[
+{
+  "model": "posts.post",
+  "pk": 1,
+  "fields": {
+    "titulo": "Primeros pasos con Python",
+    "contenido": "Para empezar con Python alcanza con instalarlo, abrir un editor y escribir un print(). Lo más útil del principio es crear un entorno virtual para cada proyecto, así las dependencias no se mezclan.",
+    "autor": "Facundo Leyria",
+    "fecha_creacion": "2026-12-28T14:46:20.192Z",
+    "estado": "publicado"
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 2,
+  "fields": {
+    "titulo": "Qué es la inteligencia artificial",
+    "contenido": "La inteligencia artificial agrupa técnicas que permiten a un programa resolver tareas que suelen necesitar criterio humano, como entender un texto o reconocer una imagen.\r\n\r\nHoy se usa en buscadores, traductores y asistentes.",
+    "autor": "Facundo Leyria",
+    "fecha_creacion": "2026-12-28T14:46:20.678Z",
+    "estado": "publicado"
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 3,
+  "fields": {
+    "titulo": "De diccionarios a modelos de Django",
+    "contenido": "En la consola, cada post era un diccionario. En Django es un modelo: una clase que define los campos y que se guarda sola en la base de datos gracias al ORM.",
+    "autor": "Facundo Leyria",
+    "fecha_creacion": "2026-12-28T14:46:21.205Z",
+    "estado": "publicado"
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 4,
+  "fields": {
+    "titulo": "Formularios en Django",
+    "contenido": "Notas para un próximo post sobre cómo crear y editar publicaciones desde el sitio.",
+    "autor": "Facundo Leyria",
+    "fecha_creacion": "2026-12-28T14:46:21.635Z",
+    "estado": "borrador"
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 5,
+  "fields": {
+    "titulo": "El blog por consola",
+    "contenido": "Así era la primera versión del proyecto, con un menú de opciones en la terminal.",
+    "autor": "Facundo Leyria",
+    "fecha_creacion": "2026-12-28T14:46:22.057Z",
+    "estado": "archivado"
+  }
+}
+]
