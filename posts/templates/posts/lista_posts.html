@@ -3,14 +3,27 @@
 {% block title %}Posts | Blog Django{% endblock %}
 
 {% block content %}
-<h1>Posts</h1>
+<div class="titulo-con-accion">
+    <h1>Posts</h1>
+    <a class="boton" href="{% url 'posts:crear_post' %}">Crear post</a>
+</div>
+
+<nav class="filtros" aria-label="Filtrar por estado">
+    {% for valor, nombre in estados %}
+    <a href="{% url 'posts:lista_posts' %}?estado={{ valor }}" {% if valor == estado_actual %}class="activo" aria-current="true"{% endif %}>{{ nombre }}</a>
+    {% endfor %}
+</nav>
+
 {% for post in posts %}
 <article class="post">
-    <h2>{{ post.titulo }}</h2>
+    {% if post.imagen %}
+    <img src="{{ post.imagen.url }}" alt="Imagen de {{ post.titulo }}">
+    {% endif %}
+    <h2><a href="{% url 'posts:detalle_post' post.pk %}">{{ post.titulo }}</a></h2>
     <p class="datos">{{ post.autor }} · {{ post.fecha_creacion|date:"j \d\e F \d\e Y" }}</p>
-    {{ post.contenido|linebreaks }}
+    <p>{{ post.contenido|truncatewords:30 }}</p>
 </article>
 {% empty %}
-<p>Todavía no hay posts publicados.</p>
+<p>No hay posts en este estado.</p>
 {% endfor %}
 {% endblock %}

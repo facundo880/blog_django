@@ -11,7 +11,7 @@
     <h2>Últimos posts</h2>
     {% for post in posts %}
     <article class="post">
-        <h3>{{ post.titulo }}</h3>
+        <h3><a href="{% url 'posts:detalle_post' post.pk %}">{{ post.titulo }}</a></h3>
         <p class="datos">{{ post.autor }} · {{ post.fecha_creacion|date:"j \d\e F \d\e Y" }}</p>
         <p>{{ post.contenido|truncatewords:20 }}</p>
     </article>

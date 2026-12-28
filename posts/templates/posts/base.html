@@ -18,6 +18,10 @@
     </header>
 
     <main class="contenido">
+        {% for message in messages %}
+        <p class="mensaje" role="status">{{ message }}</p>
+        {% endfor %}
+
         {% block content %}{% endblock %}
     </main>
 

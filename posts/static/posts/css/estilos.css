@@ -145,6 +145,148 @@ section {
     font-size: 0.95rem;
 }
 
+.post a {
+    color: var(--texto);
+}
+
+.post a:hover {
+    color: var(--verde);
+}
+
+.post img,
+.detalle img {
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.post img {
+    height: 14rem;
+    margin-bottom: 1rem;
+    object-fit: cover;
+}
+
+.detalle img {
+    height: auto;
+    margin: 1.5rem 0;
+}
+
+.detalle .datos {
+    color: var(--texto-suave);
+}
+
+.titulo-con-accion {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.titulo-con-accion h1 {
+    margin: 0;
+}
+
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+    border-bottom: 1px solid var(--borde);
+}
+
+.filtros a {
+    padding: 0.4rem 0;
+    border-bottom: 3px solid transparent;
+    color: var(--texto-suave);
+    text-decoration: none;
+}
+
+.filtros a:hover,
+.filtros a.activo {
+    border-color: var(--verde);
+    color: var(--verde);
+}
+
+/* Botones, mensajes y formularios */
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.acciones a:not(.boton) {
+    color: var(--verde);
+}
+
+button.boton {
+    border: 0;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.boton-peligro {
+    background: #a32a1e;
+}
+
+.boton-peligro:hover {
+    background: #c0392b;
+}
+
+.mensaje {
+    margin: 0 0 1.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    background: var(--verde-claro);
+    color: var(--verde);
+}
+
+.formulario label {
+    font-weight: 600;
+}
+
+.formulario input[type="text"],
+.formulario textarea,
+.formulario select {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #8fa39a;
+    border-radius: 6px;
+    background: var(--superficie);
+    color: var(--texto);
+    font: inherit;
+}
+
+.formulario input[type="file"] {
+    display: block;
+    max-width: 100%;
+    margin-top: 0.25rem;
+    font: inherit;
+}
+
+.formulario :focus-visible {
+    outline: 3px solid #f2b84b;
+    outline-offset: 1px;
+}
+
+.helptext {
+    display: block;
+    color: var(--texto-suave);
+    font-size: 0.95rem;
+}
+
+.errorlist {
+    margin: 0;
+    padding: 0;
+    color: #a32a1e;
+    list-style: none;
+}
+
 /* Pie de pagina */
 .pie {
     padding: 1.25rem 1.5rem;

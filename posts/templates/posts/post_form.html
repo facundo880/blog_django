@@ -1,0 +1,16 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}{% if post %}Editar post{% else %}Crear post{% endif %} | Blog Django{% endblock %}
+
+{% block content %}
+<h1>{% if post %}Editar post{% else %}Crear post{% endif %}</h1>
+
+<form class="formulario" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <div class="acciones">
+        <button class="boton" type="submit">{% if post %}Guardar cambios{% else %}Crear post{% endif %}</button>
+        <a href="{% if post %}{% url 'posts:detalle_post' post.pk %}{% else %}{% url 'posts:lista_posts' %}{% endif %}">Cancelar</a>
+    </div>
+</form>
+{% endblock %}
