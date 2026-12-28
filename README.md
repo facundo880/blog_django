@@ -11,6 +11,8 @@ Incluye la configuración base del proyecto (`blog_project`), en español y con 
 
 ## Instalación
 
+Requiere Python 3.12 o superior.
+
 Clonar el repositorio:
 
 ```bash
